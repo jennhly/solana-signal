@@ -1,24 +1,24 @@
 # Solana Signal — Ecosystem Report
 
-Generated: `2026-12-06T20:28:02.349468Z` · Health: **Healthy** · Schema: `1.0.0`
+Generated: `2026-12-07T08:02:54.066746Z` · Health: **Healthy** · Schema: `1.0.0`
 
 ## Executive signal
 
-- Throughput: **1,662.97 TPS**
+- Throughput: **1,365.18 TPS**
 - Average slot time: **0.21 seconds**
-- Active / delinquent validators: **640 / 34**
-- SOL price: **61.96 USD** (9.50 % over 24h)
-- DeFi TVL: **4.19B USD** · DEX volume: **2.23B USD**
+- Active / delinquent validators: **639 / 35**
+- SOL price: **61.68 USD** (4.18 % over 24h)
+- DeFi TVL: **4.20B USD** · DEX volume: **1.73B USD**
 
 ## Network
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| TPS | 1,662.97 TPS | live · Solana RPC · getRecentPerformanceSamples |
+| TPS | 1,365.18 TPS | live · Solana RPC · getRecentPerformanceSamples |
 | Slot time | 0.21 seconds | live · Solana RPC · getRecentPerformanceSamples |
-| Block height | 456.33M blocks | live · Solana RPC · getBlockHeight |
+| Block height | 456.52M blocks | live · Solana RPC · getBlockHeight |
 | Epoch | 1,107 | live · Solana RPC · getEpochInfo |
-| Epoch progress | 21.38 % | live · Solana RPC · getEpochInfo |
+| Epoch progress | 66.64 % | live · Solana RPC · getEpochInfo |
 | SOL supply | 638.83M SOL | live · Solana RPC · getSupply |
 
 ## Validator health
@@ -42,11 +42,11 @@ The stake concentration coefficient is **17**: the minimum ranked validator coun
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| SOL price | 61.96 USD | live · CoinGecko |
-| DeFi TVL | 4.19B USD | live · DefiLlama |
-| Stablecoin supply | 11.86B USD | live · DefiLlama Stablecoins |
-| DEX volume · 24h | 2.23B USD | live · DefiLlama DEX |
-| Application fees · 24h | 6.81M USD | live · DefiLlama Fees |
+| SOL price | 61.68 USD | live · CoinGecko |
+| DeFi TVL | 4.20B USD | live · DefiLlama |
+| Stablecoin supply | 12.12B USD | live · DefiLlama Stablecoins |
+| DEX volume · 24h | 1.73B USD | live · DefiLlama DEX |
+| Application fees · 24h | 5.91M USD | live · DefiLlama Fees |
 | Median priority fee | 0.00 micro-lamports/CU | derived · Solana RPC · getRecentPrioritizationFees |
 | Daily active addresses | 595,926 addresses | derived · Solana Data · Dune, Goldsky, Top Ledger |
 | Tokenized assets | 2.80B USD | curated · Solana Ecosystem Roundup · May 2026 |
