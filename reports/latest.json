@@ -1,24 +1,24 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-18T12:40:15.209572Z",
+  "generatedAt": "2026-12-18T21:56:43.890495Z",
   "freshnessSeconds": 0,
   "health": "healthy",
   "network": {
     "tps": {
-      "value": 1582.4833333333333,
+      "value": 3461.2,
       "unit": "TPS",
       "status": "live",
       "source": "Solana RPC \u00b7 getRecentPerformanceSamples",
       "note": "Non-vote transactions"
     },
     "slotTime": {
-      "value": 0.21897810218978103,
+      "value": 0.22304832713754646,
       "unit": "seconds",
       "status": "live",
       "source": "Solana RPC \u00b7 getRecentPerformanceSamples"
     },
     "blockHeight": {
-      "value": 461009060,
+      "value": 461162784,
       "unit": "blocks",
       "status": "live",
       "source": "Solana RPC \u00b7 getBlockHeight"
@@ -30,13 +30,13 @@
       "source": "Solana RPC \u00b7 getEpochInfo"
     },
     "epochProgress": {
-      "value": 7.24236111111111,
+      "value": 42.83657407407407,
       "unit": "%",
       "status": "live",
       "source": "Solana RPC \u00b7 getEpochInfo"
     },
     "supply": {
-      "value": 639495821.0783169,
+      "value": 639495642.6632516,
       "unit": "SOL",
       "status": "live",
       "source": "Solana RPC \u00b7 getSupply"
@@ -44,25 +44,25 @@
   },
   "validators": {
     "active": {
-      "value": 640,
+      "value": 639,
       "unit": "validators",
       "status": "live",
       "source": "Solana RPC \u00b7 getVoteAccounts"
     },
     "delinquent": {
-      "value": 44,
+      "value": 45,
       "unit": "validators",
       "status": "live",
       "source": "Solana RPC \u00b7 getVoteAccounts"
     },
     "activeStake": {
-      "value": 412950763.1989105,
+      "value": 412950760.199755,
       "unit": "SOL",
       "status": "live",
       "source": "Solana RPC \u00b7 getVoteAccounts"
     },
     "delinquentStakePct": {
-      "value": 0.012042171863487928,
+      "value": 0.012042898050361473,
       "unit": "%",
       "status": "derived",
       "source": "Solana RPC \u00b7 derived"
@@ -159,37 +159,37 @@
   },
   "markets": {
     "solPrice": {
-      "value": 55.26,
+      "value": 57.93,
       "unit": "USD",
       "status": "live",
       "source": "CoinGecko"
     },
     "solChange24h": {
-      "value": -2.9645541661528467,
+      "value": 0.08185395510756184,
       "unit": "%",
       "status": "live",
       "source": "CoinGecko"
     },
     "tvl": {
-      "value": 3896144977.4982576,
+      "value": 3986479580.538253,
       "unit": "USD",
       "status": "live",
       "source": "DefiLlama"
     },
     "stablecoinSupply": {
-      "value": 12756427167.116571,
+      "value": 12434173530.337578,
       "unit": "USD",
       "status": "live",
       "source": "DefiLlama Stablecoins"
     },
     "dexVolume24h": {
-      "value": 1067258328.59,
+      "value": 1067263875.59,
       "unit": "USD",
       "status": "live",
       "source": "DefiLlama DEX"
     },
     "protocolRevenue24h": {
-      "value": 6125731.299999997,
+      "value": 6127752.329999997,
       "unit": "USD",
       "status": "live",
       "source": "DefiLlama Fees",
@@ -219,43 +219,43 @@
   "history": [
     {
       "label": "T-7",
-      "tps": 1548.1166666666666,
-      "slotTime": 0.21660649819494585
+      "tps": 2069.55,
+      "slotTime": 0.21428571428571427
     },
     {
       "label": "T-6",
-      "tps": 1528.7833333333333,
-      "slotTime": 0.2158273381294964
+      "tps": 1451.45,
+      "slotTime": 0.21428571428571427
     },
     {
       "label": "T-5",
-      "tps": 1336.2333333333333,
-      "slotTime": 0.21505376344086022
+      "tps": 1624.8,
+      "slotTime": 0.2158273381294964
     },
     {
       "label": "T-4",
-      "tps": 1273.9333333333334,
-      "slotTime": 0.22304832713754646
+      "tps": 2301.55,
+      "slotTime": 0.21201413427561838
     },
     {
       "label": "T-3",
-      "tps": 1363.1,
-      "slotTime": 0.22304832713754646
+      "tps": 2141.5833333333335,
+      "slotTime": 0.21660649819494585
     },
     {
       "label": "T-2",
-      "tps": 1776.55,
-      "slotTime": 0.21352313167259787
+      "tps": 2247.85,
+      "slotTime": 0.21739130434782608
     },
     {
       "label": "T-1",
-      "tps": 1539.1666666666667,
-      "slotTime": 0.22140221402214022
+      "tps": 2019.15,
+      "slotTime": 0.21352313167259787
     },
     {
       "label": "T-0",
-      "tps": 1582.4833333333333,
-      "slotTime": 0.21897810218978103
+      "tps": 3461.2,
+      "slotTime": 0.22304832713754646
     }
   ],
   "alerts": [

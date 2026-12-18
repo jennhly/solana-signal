@@ -1,24 +1,24 @@
 # Solana Signal — Ecosystem Report
 
-Generated: `2026-12-18T12:40:15.209572Z` · Health: **Healthy** · Schema: `1.0.0`
+Generated: `2026-12-18T21:56:43.890495Z` · Health: **Healthy** · Schema: `1.0.0`
 
 ## Executive signal
 
-- Throughput: **1,582.48 TPS**
+- Throughput: **3,461.20 TPS**
 - Average slot time: **0.22 seconds**
-- Active / delinquent validators: **640 / 44**
-- SOL price: **55.26 USD** (-2.96 % over 24h)
-- DeFi TVL: **3.90B USD** · DEX volume: **1.07B USD**
+- Active / delinquent validators: **639 / 45**
+- SOL price: **57.93 USD** (0.08 % over 24h)
+- DeFi TVL: **3.99B USD** · DEX volume: **1.07B USD**
 
 ## Network
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| TPS | 1,582.48 TPS | live · Solana RPC · getRecentPerformanceSamples |
+| TPS | 3,461.20 TPS | live · Solana RPC · getRecentPerformanceSamples |
 | Slot time | 0.22 seconds | live · Solana RPC · getRecentPerformanceSamples |
-| Block height | 461.01M blocks | live · Solana RPC · getBlockHeight |
+| Block height | 461.16M blocks | live · Solana RPC · getBlockHeight |
 | Epoch | 1,118 | live · Solana RPC · getEpochInfo |
-| Epoch progress | 7.24 % | live · Solana RPC · getEpochInfo |
+| Epoch progress | 42.84 % | live · Solana RPC · getEpochInfo |
 | SOL supply | 639.50M SOL | live · Solana RPC · getSupply |
 
 ## Validator health
@@ -42,9 +42,9 @@ The stake concentration coefficient is **18**: the minimum ranked validator coun
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| SOL price | 55.26 USD | live · CoinGecko |
-| DeFi TVL | 3.90B USD | live · DefiLlama |
-| Stablecoin supply | 12.76B USD | live · DefiLlama Stablecoins |
+| SOL price | 57.93 USD | live · CoinGecko |
+| DeFi TVL | 3.99B USD | live · DefiLlama |
+| Stablecoin supply | 12.43B USD | live · DefiLlama Stablecoins |
 | DEX volume · 24h | 1.07B USD | live · DefiLlama DEX |
 | Application fees · 24h | 6.13M USD | live · DefiLlama Fees |
 | Median priority fee | 0.00 micro-lamports/CU | derived · Solana RPC · getRecentPrioritizationFees |
