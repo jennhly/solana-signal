@@ -1,24 +1,24 @@
 # Solana Signal — Ecosystem Report
 
-Generated: `2026-12-19T17:00:16.204568Z` · Health: **Healthy** · Schema: `1.0.0`
+Generated: `2026-12-19T21:14:24.844560Z` · Health: **Healthy** · Schema: `1.0.0`
 
 ## Executive signal
 
-- Throughput: **1,178.33 TPS**
-- Average slot time: **0.22 seconds**
+- Throughput: **1,501.93 TPS**
+- Average slot time: **0.21 seconds**
 - Active / delinquent validators: **637 / 48**
-- SOL price: **60.15 USD** (5.64 % over 24h)
-- DeFi TVL: **4.11B USD** · DEX volume: **1.01B USD**
+- SOL price: **60.25 USD** (5.52 % over 24h)
+- DeFi TVL: **4.09B USD** · DEX volume: **1.01B USD**
 
 ## Network
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| TPS | 1,178.33 TPS | live · Solana RPC · getRecentPerformanceSamples |
-| Slot time | 0.22 seconds | live · Solana RPC · getRecentPerformanceSamples |
-| Block height | 461.48M blocks | live · Solana RPC · getBlockHeight |
+| TPS | 1,501.93 TPS | live · Solana RPC · getRecentPerformanceSamples |
+| Slot time | 0.21 seconds | live · Solana RPC · getRecentPerformanceSamples |
+| Block height | 461.55M blocks | live · Solana RPC · getBlockHeight |
 | Epoch | 1,119 | live · Solana RPC · getEpochInfo |
-| Epoch progress | 16.07 % | live · Solana RPC · getEpochInfo |
+| Epoch progress | 32.37 % | live · Solana RPC · getEpochInfo |
 | SOL supply | 639.56M SOL | live · Solana RPC · getSupply |
 
 ## Validator health
@@ -42,9 +42,9 @@ The stake concentration coefficient is **18**: the minimum ranked validator coun
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| SOL price | 60.15 USD | live · CoinGecko |
-| DeFi TVL | 4.11B USD | live · DefiLlama |
-| Stablecoin supply | 12.50B USD | live · DefiLlama Stablecoins |
+| SOL price | 60.25 USD | live · CoinGecko |
+| DeFi TVL | 4.09B USD | live · DefiLlama |
+| Stablecoin supply | 12.52B USD | live · DefiLlama Stablecoins |
 | DEX volume · 24h | 1.01B USD | live · DefiLlama DEX |
 | Application fees · 24h | 6.47M USD | live · DefiLlama Fees |
 | Median priority fee | 0.00 micro-lamports/CU | derived · Solana RPC · getRecentPrioritizationFees |
