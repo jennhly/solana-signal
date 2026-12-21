@@ -1,24 +1,24 @@
 # Solana Signal — Ecosystem Report
 
-Generated: `2026-12-20T21:33:55.427117Z` · Health: **Healthy** · Schema: `1.0.0`
+Generated: `2026-12-21T05:34:18.631818Z` · Health: **Healthy** · Schema: `1.0.0`
 
 ## Executive signal
 
-- Throughput: **1,281.72 TPS**
+- Throughput: **1,246.25 TPS**
 - Average slot time: **0.21 seconds**
-- Active / delinquent validators: **641 / 46**
-- SOL price: **60.02 USD** (-0.25 % over 24h)
-- DeFi TVL: **4.09B USD** · DEX volume: **855.19M USD**
+- Active / delinquent validators: **642 / 45**
+- SOL price: **59.01 USD** (-0.21 % over 24h)
+- DeFi TVL: **4.04B USD** · DEX volume: **884.52M USD**
 
 ## Network
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| TPS | 1,281.72 TPS | live · Solana RPC · getRecentPerformanceSamples |
+| TPS | 1,246.25 TPS | live · Solana RPC · getRecentPerformanceSamples |
 | Slot time | 0.21 seconds | live · Solana RPC · getRecentPerformanceSamples |
-| Block height | 461.95M blocks | live · Solana RPC · getBlockHeight |
+| Block height | 462.09M blocks | live · Solana RPC · getBlockHeight |
 | Epoch | 1,120 | live · Solana RPC · getEpochInfo |
-| Epoch progress | 26.08 % | live · Solana RPC · getEpochInfo |
+| Epoch progress | 56.94 % | live · Solana RPC · getEpochInfo |
 | SOL supply | 639.62M SOL | live · Solana RPC · getSupply |
 
 ## Validator health
@@ -42,10 +42,10 @@ The stake concentration coefficient is **18**: the minimum ranked validator coun
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| SOL price | 60.02 USD | live · CoinGecko |
-| DeFi TVL | 4.09B USD | live · DefiLlama |
-| Stablecoin supply | 12.37B USD | live · DefiLlama Stablecoins |
-| DEX volume · 24h | 855.19M USD | live · DefiLlama DEX |
+| SOL price | 59.01 USD | live · CoinGecko |
+| DeFi TVL | 4.04B USD | live · DefiLlama |
+| Stablecoin supply | 12.40B USD | live · DefiLlama Stablecoins |
+| DEX volume · 24h | 884.52M USD | live · DefiLlama DEX |
 | Application fees · 24h | 5.14M USD | live · DefiLlama Fees |
 | Median priority fee | 0.00 micro-lamports/CU | derived · Solana RPC · getRecentPrioritizationFees |
 | Daily active addresses | 595,926 addresses | derived · Solana Data · Dune, Goldsky, Top Ledger |
