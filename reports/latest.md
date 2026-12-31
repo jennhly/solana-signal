@@ -1,24 +1,24 @@
 # Solana Signal — Ecosystem Report
 
-Generated: `2026-12-30T19:28:38.714178Z` · Health: **Healthy** · Schema: `1.0.0`
+Generated: `2026-12-31T06:14:35.169143Z` · Health: **Healthy** · Schema: `1.0.0`
 
 ## Executive signal
 
-- Throughput: **3,456.18 TPS**
-- Average slot time: **0.22 seconds**
-- Active / delinquent validators: **636 / 57**
-- SOL price: **58.56 USD** (-0.34 % over 24h)
-- DeFi TVL: **4.07B USD** · DEX volume: **1.14B USD**
+- Throughput: **2,328.47 TPS**
+- Average slot time: **0.21 seconds**
+- Active / delinquent validators: **637 / 56**
+- SOL price: **61.26 USD** (1.81 % over 24h)
+- DeFi TVL: **3.95B USD** · DEX volume: **1.17B USD**
 
 ## Network
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| TPS | 3,456.18 TPS | live · Solana RPC · getRecentPerformanceSamples |
-| Slot time | 0.22 seconds | live · Solana RPC · getRecentPerformanceSamples |
-| Block height | 465.91M blocks | live · Solana RPC · getBlockHeight |
+| TPS | 2,328.47 TPS | live · Solana RPC · getRecentPerformanceSamples |
+| Slot time | 0.21 seconds | live · Solana RPC · getRecentPerformanceSamples |
+| Block height | 466.09M blocks | live · Solana RPC · getBlockHeight |
 | Epoch | 1,129 | live · Solana RPC · getEpochInfo |
-| Epoch progress | 42.31 % | live · Solana RPC · getEpochInfo |
+| Epoch progress | 83.77 % | live · Solana RPC · getEpochInfo |
 | SOL supply | 640.16M SOL | live · Solana RPC · getSupply |
 
 ## Validator health
@@ -42,11 +42,11 @@ The stake concentration coefficient is **17**: the minimum ranked validator coun
 
 | Metric | Value | Provenance |
 |---|---:|---|
-| SOL price | 58.56 USD | live · CoinGecko |
-| DeFi TVL | 4.07B USD | live · DefiLlama |
-| Stablecoin supply | 12.23B USD | live · DefiLlama Stablecoins |
-| DEX volume · 24h | 1.14B USD | live · DefiLlama DEX |
-| Application fees · 24h | 6.29M USD | live · DefiLlama Fees |
+| SOL price | 61.26 USD | live · CoinGecko |
+| DeFi TVL | 3.95B USD | live · DefiLlama |
+| Stablecoin supply | 11.97B USD | live · DefiLlama Stablecoins |
+| DEX volume · 24h | 1.17B USD | live · DefiLlama DEX |
+| Application fees · 24h | 6.19M USD | live · DefiLlama Fees |
 | Median priority fee | 0.00 micro-lamports/CU | derived · Solana RPC · getRecentPrioritizationFees |
 | Daily active addresses | 595,926 addresses | derived · Solana Data · Dune, Goldsky, Top Ledger |
 | Tokenized assets | 2.80B USD | curated · Solana Ecosystem Roundup · May 2026 |
